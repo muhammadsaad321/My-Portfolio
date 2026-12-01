@@ -1,0 +1,27 @@
+# Dependencies
+node_modules/
+.npm/
+
+# Build output
+dist/
+.next/
+out/
+.turbo/
+
+# Secrets / local env
+.env
+.env.local
+.env.*.local
+**/.env
+!**/.env.example
+
+# Runtime data (not source)
+backend/data/inquiries.json
+backend/data/settings.json
+
+# OS / editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+*.log
